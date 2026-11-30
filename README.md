@@ -14,9 +14,11 @@ polinrider
 | Cask | What it is |
 |---|---|
 | [`sukhi-play`](Casks/sukhi-play.rb) | A locked-down browser that opens only the websites a grown-up chose. For small children. [Source](https://github.com/meSingh/sukhi-play) |
+| [`sidekick`](Casks/sidekick.rb) | Google Tasks as a floating list on your Mac's desktop. [Website](https://heysidekick.app/) |
 
 ```bash
 brew install --cask meSingh/tap/sukhi-play
+brew install --cask meSingh/tap/sidekick
 ```
 
 Sukhi Play is signed but not notarised, so macOS blocks the first launch and
