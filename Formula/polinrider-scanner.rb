@@ -1,30 +1,30 @@
 class PolinriderScanner < Formula
   desc "Detect and clean up after the PolinRider supply-chain campaign"
   homepage "https://github.com/meSingh/polinrider-scanner"
-  version "3.3.3"
+  version "4.0.0"
   license "MIT"
 
   # One prebuilt binary per platform, from the signed release. Each archive
   # carries the binary with its indicator set (ioc/) beside it.
   on_macos do
     on_arm do
-      url "https://github.com/meSingh/polinrider-scanner/releases/download/v3.3.3/polinrider-v3.3.3-macos-arm64.tar.gz"
-      sha256 "8dce089f8c824c5985fc3b445e71db0ffc352ad929ed2176803c269eb810a23b"
+      url "https://github.com/meSingh/polinrider-scanner/releases/download/v4.0.0/polinrider-v4.0.0-macos-arm64.tar.gz"
+      sha256 "893c2b9229e830f728a53e42cf4e0b01847419276c5eb0bc50092e1f65ce91f4"
     end
     on_intel do
-      url "https://github.com/meSingh/polinrider-scanner/releases/download/v3.3.3/polinrider-v3.3.3-macos-x86_64.tar.gz"
-      sha256 "3807fbf0793bc42a0e4e708569abbf94916db0c17e96aeabefbcbe304884ab4d"
+      url "https://github.com/meSingh/polinrider-scanner/releases/download/v4.0.0/polinrider-v4.0.0-macos-x86_64.tar.gz"
+      sha256 "d7dd157b32d9696828463f6bebaaa1c667dbfa695f9a4ec4df8e412c73327ff2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/meSingh/polinrider-scanner/releases/download/v3.3.3/polinrider-v3.3.3-linux-arm64.tar.gz"
-      sha256 "f1dd315c6f3117d8794bdbe0c28ab78167fc45ee6e629998cf7b77946a29cf33"
+      url "https://github.com/meSingh/polinrider-scanner/releases/download/v4.0.0/polinrider-v4.0.0-linux-arm64.tar.gz"
+      sha256 "c360d6752395e6091d0eb1c31cee4adc8dc2265f1bde3eabc86a0c4ed6acc120"
     end
     on_intel do
-      url "https://github.com/meSingh/polinrider-scanner/releases/download/v3.3.3/polinrider-v3.3.3-linux-x86_64.tar.gz"
-      sha256 "0b794c9b4fb44473494b4fc92b719ac9a719d9b92c553f9065dbe91680d3f42a"
+      url "https://github.com/meSingh/polinrider-scanner/releases/download/v4.0.0/polinrider-v4.0.0-linux-x86_64.tar.gz"
+      sha256 "a097494c989f4a58623c9803b9d028d6a22800850882e1048b87ef8b4d95902d"
     end
   end
 
